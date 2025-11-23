@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cal Quimet — Pau, natura i llar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #fcfcfb;
+      color: #3b3628;
+    }
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            olive: {
+              50: '#f4f5f0',
+              100: '#e6e7db',
+              200: '#d0d2bd',
+              300: '#b3b698',
+              400: '#93956d', /* Primary brand color */
+              500: '#767853',
+              600: '#5c5e41',
+              700: '#4a4b35',
+              800: '#3e3f2e',
+              900: '#353629',
+            },
+            terracotta: {
+              DEFAULT: '#94624a',
+              hover: '#7b4e3b',
+            },
+            stone: {
+              surface: '#f1f1e9',
+              dark: '#504836',
+              muted: '#777264',
+            }
+          },
+          borderRadius: {
+            'soft': '14px',
+          },
+          boxShadow: {
+            'soft': '0 10px 25px rgba(0,0,0,0.08)',
+          }
+        }
+      }
+    }
+  </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
